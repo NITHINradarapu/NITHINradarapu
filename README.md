@@ -89,20 +89,15 @@ email: radarapunithin05@gmail.com
 ## 📊 GitHub Statistics
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=NITHINradarapu&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=6AD3F7&icon_color=6AD3F7&text_color=ffffff" alt="GitHub statistics showing commits and contributions" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NITHINradarapu&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6AD3F7&text_color=ffffff" alt="Most used programming languages" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NITHINradarapu/NITHINradarapu/main/profile-3d-contrib/profile-night-rainbow.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/NITHINradarapu/NITHINradarapu/main/profile-3d-contrib/profile-season-animate.svg" />
+    <img width="95%" alt="3D contribution calendar with stats and language breakdown" src="https://raw.githubusercontent.com/NITHINradarapu/NITHINradarapu/main/profile-3d-contrib/profile-night-rainbow.svg" />
+  </picture>
 </div>
 
 <div align="center">
-  <img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=NITHINradarapu&theme=tokyonight&hide_border=true&background=0D1117&ring=6AD3F7&fire=FF6B6B&currStreakLabel=6AD3F7" alt="GitHub contribution streak statistics" />
-</div>
-
----
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=NITHINradarapu&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=10" alt="GitHub profile achievement trophies" />
+  <img width="70%" src="https://streak-stats.demolab.com/?user=NITHINradarapu&theme=tokyonight&hide_border=true&background=0D1117&ring=6AD3F7&fire=FF6B6B&currStreakLabel=6AD3F7" alt="GitHub contribution streak statistics" />
 </div>
 
 ---
@@ -115,14 +110,6 @@ email: radarapunithin05@gmail.com
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/NITHINradarapu/NITHINradarapu/output/github-contribution-grid-snake.svg" />
     <img alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/NITHINradarapu/NITHINradarapu/output/github-contribution-grid-snake.svg" />
   </picture>
-</div>
-
----
-
-## 📈 Activity Graph
-
-<div align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=NITHINradarapu&bg_color=0D1117&color=6AD3F7&line=6AD3F7&point=FFFFFF&area=true&hide_border=true" alt="GitHub contribution activity graph over time" />
 </div>
 
 ---
